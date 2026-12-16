@@ -1,8 +1,8 @@
 # cat-text-3am-line
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--quiet--lynx--81--4630--the--funniest--one--line--text--from--6c282a60-blue)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![GitHub](https://img.shields.io/badge/GitHub-muse--raymond--2%2Fcat--text--3am--line-black)](https://github.com/muse-raymond-2/cat-text-3am-line)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/muse-raymond-2/cat-text-3am-line/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/muse-raymond-2/cat-text-3am-line/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
 A one-line entry for the make.fun bounty asking for the funniest text your cat would send at 3 A.M. — deadpan cat logic, a red dot on the wall, and a set of keys relocated under the fridge for safekeeping.
 
